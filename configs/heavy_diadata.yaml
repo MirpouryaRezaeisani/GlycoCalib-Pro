@@ -1,0 +1,19 @@
+seed: 42
+data_dir: "data/raw"
+max_patients: 160
+min_readings_per_patient: 1500
+max_windows_per_patient: 8000
+dt_min: 5
+lookback_steps: 48
+horizon_steps: 12
+quantiles: [0.1, 0.5, 0.9]
+alpha: 0.2
+aci_lr: 0.05
+aci_window: 250
+epochs: 25
+batch_size: 512
+lr: 0.001
+weight_decay: 0.0001
+hypo_threshold: 70.0
+hyper_threshold: 250.0
+glucose_scale: 400.0
